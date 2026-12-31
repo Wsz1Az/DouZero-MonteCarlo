@@ -50,3 +50,10 @@ Fix confidence at 0.9 and vary the synthetic reward. Time the large-gap case 20,
 **0.40 vs 0.45 → 3 · 0.40 vs 0.85 → 7 · 0.778 µs/op**
 
 [benchmark.py](benchmark.py) ran on Windows with Python 3.13. Timing is the median of seven batch means. The animation reveals the captured results in order.
+
+
+## Project background
+
+I built this bot independently for the Fall 2025 Python Programming course competition at Beijing University of Posts and Telecommunications (BUPT). My overall course grade was 96/100. I used a pretrained DouZero model and designed and implemented a strategy that combines its predictions with rewards from Monte Carlo simulations.
+
+I kept early versions locally. The commit history begins in December 2026, when I organised the code and documentation and published them on GitHub.
